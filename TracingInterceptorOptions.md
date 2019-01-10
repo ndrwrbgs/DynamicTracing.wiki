@@ -1,5 +1,3 @@
-# TracingInterceptorOptions
-
 ## Func<object, string> FormatArgumentForTag
 
 If non-null, this is called for each argument passed to the method (e.g. `a` and `b` on `ISomething.Add` above), and the result is set as a tag on the span for the method call. The key for the tag will be the parameter name.
